@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja Premium | Ciacarne</title>
+  <meta
+    name="description"
+    content="Catálogo premium da Ciacarne com filtros rápidos, navegação comercial e vitrine mais sofisticada para o protótipo visual do e-commerce."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/header-footer.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+<body data-page="produtos">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="store-page-hero">
+      <div class="container">
+        <div class="breadcrumb store-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Loja</span>
+        </div>
+
+        <div class="store-page-hero-grid">
+          <div class="store-page-hero-content">
+            <span class="section-kicker">Catálogo premium</span>
+            <h1>
+              Uma vitrine mais elegante, mais forte e muito mais pronta para vender.
+            </h1>
+            <p>
+              Este catálogo foi pensado para dar mais presença à Ciacarne: filtros rápidos,
+              leitura mais comercial, áreas com mais respiro e cards com mais impacto visual.
+              A ideia aqui é fazer a loja parecer mais madura, mais premium e mais próxima de um e-commerce real.
+            </p>
+
+            <div class="store-page-hero-actions">
+              <a href="#catalogSection" class="btn-primary">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Explorar catálogo</span>
+              </a>
+
+              <a
+                href="https://wa.me/5531980392433"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-secondary"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Comprar no WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="store-page-hero-tags">
+              <span><i class="fa-solid fa-fire"></i> Mais presença visual</span>
+              <span><i class="fa-solid fa-layer-group"></i> Navegação comercial</span>
+              <span><i class="fa-solid fa-bag-shopping"></i> Fluxo mais vendedor</span>
+            </div>
+          </div>
+
+          <article class="store-page-hero-offer">
+            <span class="store-page-offer-badge">Linha assinatura</span>
+            <div>
+              <h2>Bacon & Defumados</h2>
+              <p>
+                Uma família perfeita para abrir a vitrine com força, valor percebido
+                e alto potencial de conversão logo na entrada da loja.
+              </p>
+            </div>
+
+            <div class="store-page-offer-price">
+              <small>A partir de</small>
+              <strong>R$ 29,90</strong>
+              <span>/ unidade</span>
+            </div>
+
+            <a href="produtos.html?tag=bacon" class="section-link" style="color:#f3d496;">
+              Ver linha bacon
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-page-benefits">
+      <div class="container">
+        <div class="store-page-benefits-grid">
+          <article class="store-page-benefit">
+            <i class="fa-solid fa-medal"></i>
+            <div>
+              <strong>Mais percepção premium</strong>
+              <span>Cards, filtros e blocos com leitura mais forte e acabamento mais sofisticado.</span>
+            </div>
+          </article>
+
+          <article class="store-page-benefit">
+            <i class="fa-solid fa-store"></i>
+            <div>
+              <strong>Mais cara de loja</strong>
+              <span>Uma estrutura mais madura para transformar catálogo em experiência comercial.</span>
+            </div>
+          </article>
+
+          <article class="store-page-benefit">
+            <i class="fa-solid fa-bolt"></i>
+            <div>
+              <strong>Mais rapidez de compra</strong>
+              <span>Busca, filtros e entrada no WhatsApp para acelerar a jornada do cliente.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-page-quick-categories">
+      <div class="container">
+        <div class="store-page-pills">
+          <a href="produtos.html" class="store-page-pill active">Toda a loja</a>
+          <a href="produtos.html?line=Processados" class="store-page-pill">Processados</a>
+          <a href="produtos.html?line=Temperados" class="store-page-pill">Temperados</a>
+          <a href="produtos.html?line=In%20Natura" class="store-page-pill">In Natura</a>
+          <a href="produtos.html?tag=bacon" class="store-page-pill">Linha Bacon</a>
+          <a href="produtos.html?tag=costela" class="store-page-pill">Costelas</a>
+          <a href="produtos.html?tag=linguicas" class="store-page-pill">Linguiças</a>
+          <a href="produtos.html?tag=destaques" class="store-page-pill">Mais vendidos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section store-catalog-section" id="catalogSection">
+      <div class="container">
+        <div class="store-toolbar-card">
+          <div class="catalog-toolbar store-catalog-toolbar">
+            <div class="catalog-search store-catalog-search">
+              <label for="catalogSearch">Buscar produto</label>
+              <div class="store-search-input-wrap">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  id="catalogSearch"
+                  type="text"
+                  placeholder="Ex.: bacon, costela, linguiça, picanha, lombo..."
+                />
+              </div>
+            </div>
+
+            <div class="catalog-filters store-catalog-filters">
+              <div class="catalog-filter-box">
+                <label for="lineFilter">Linha</label>
+                <select id="lineFilter">
+                  <option>Todas</option>
+                  <option>Processados</option>
+                  <option>Temperados</option>
+                  <option>In Natura</option>
+                </select>
+              </div>
+
+              <div class="catalog-filter-box">
+                <label for="tempFilter">Conservação</label>
+                <select id="tempFilter">
+                  <option>Todas</option>
+                  <option>Defumado</option>
+                  <option>Congelado</option>
+                  <option>Resfriado</option>
+                  <option>Cozido</option>
+                  <option>Variado</option>
+                </select>
+              </div>
+
+              <div class="catalog-filter-box">
+                <label for="focusFilter">Formato</label>
+                <select id="focusFilter">
+                  <option>Todos</option>
+                  <option>Peso fechado</option>
+                  <option>Venda consultiva</option>
+                  <option>Kit</option>
+                  <option>Premium</option>
+                  <option>Varejo</option>
+                  <option>B2B</option>
+                  <option>Campanha</option>
+                  <option>Consultivo</option>
+                  <option>Tradicional</option>
+                  <option>Diferenciado</option>
+                  <option>Destaque</option>
+                </select>
+              </div>
+
+              <div class="catalog-filter-box">
+                <label for="catalogSort">Ordenar por</label>
+                <select id="catalogSort">
+                  <option>Destaques</option>
+                  <option>Mais vendidos</option>
+                  <option>Menor preço</option>
+                  <option>Maior preço</option>
+                  <option>Novidades</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-layout store-catalog-layout">
+          <aside class="catalog-sidebar store-catalog-sidebar">
+            <div class="filter-panel store-side-panel">
+              <h3>Compre por linha</h3>
+              <div class="filter-tag-list">
+                <span class="filter-tag active">Todos</span>
+                <span class="filter-tag">Processados</span>
+                <span class="filter-tag">Temperados</span>
+                <span class="filter-tag">In Natura</span>
+                <span class="filter-tag">Bacon</span>
+                <span class="filter-tag">Costela</span>
+                <span class="filter-tag">Linguiças</span>
+              </div>
+            </div>
+
+            <div class="filter-panel store-side-panel store-side-highlight">
+              <span class="store-side-kicker">Compra assistida</span>
+              <h3>Quer fechar direto com a equipe?</h3>
+              <p>
+                Use o WhatsApp para consultar disponibilidade, valores e acelerar a negociação comercial.
+              </p>
+
+              <a
+                href="https://wa.me/5531980392433"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                Falar agora
+              </a>
+            </div>
+
+            <div class="filter-panel store-side-panel">
+              <h3>Por que esta vitrine vende melhor</h3>
+              <ul class="store-side-list">
+                <li><i class="fa-solid fa-check"></i> Cards com leitura mais forte</li>
+                <li><i class="fa-solid fa-check"></i> Filtros rápidos para descoberta</li>
+                <li><i class="fa-solid fa-check"></i> Layout mais próximo de loja real</li>
+              </ul>
+            </div>
+
+            <div class="filter-panel store-side-panel">
+              <h3>Leitura do mix</h3>
+              <p>
+                Processados puxam giro e entrada de loja, temperados aumentam valor percebido
+                e a linha in natura reforça profundidade e qualidade do catálogo.
+              </p>
+            </div>
+          </aside>
+
+          <div class="catalog-content store-catalog-content">
+            <div class="catalog-summary store-catalog-summary">
+              <div class="store-catalog-summary-text">
+                <p><strong>Carregando produtos...</strong> aguarde um instante.</p>
+                <span>Confira destaques, linhas quentes e produtos mais fortes da loja.</span>
+              </div>
+
+              <div class="store-catalog-summary-actions">
+                <a
+                  href="https://wa.me/5531980392433"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="section-link"
+                >
+                  Solicitar catálogo
+                </a>
+              </div>
+            </div>
+
+            <div class="catalog-grid store-grid-commerce" id="catalogGrid">
+              <div class="catalog-loading-state">
+                Os produtos serão carregados automaticamente pela base dinâmica.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-bottom-cta" id="contato">
+      <div class="container">
+        <div class="cta-banner-content store-bottom-cta-content">
+          <div class="cta-banner-text">
+            <span class="section-kicker section-kicker-light">Atendimento comercial</span>
+            <h2>Precisa de ajuda para montar o pedido?</h2>
+            <p>
+              Fale com a equipe Ciacarne para consultar disponibilidade, condições
+              comerciais e acelerar o fechamento da compra.
+            </p>
+          </div>
+
+          <div class="cta-banner-actions">
+            <a
+              href="https://wa.me/5531980392433"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary btn-primary-light"
+            >
+              Pedir no WhatsApp
+            </a>
+
+            <a href="checkout.html" class="btn-outline-light">
+              Ir para pagamento
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/load-partials.js"></script>
+  <script src="assets/js/store-header.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

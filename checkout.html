@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagamento | Ciacarne</title>
+  <meta
+    name="description"
+    content="Checkout premium da loja Ciacarne com identificação, entrega, pagamento e resumo visual do pedido."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/header-footer.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+<body data-page="checkout">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="checkout-section">
+      <div class="container">
+        <div class="breadcrumb checkout-breadcrumb" style="margin-bottom: 22px;">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="produtos.html">Loja</a>
+          <span>/</span>
+          <span>Pagamento</span>
+        </div>
+
+        <div class="checkout-grid">
+          <div class="checkout-main">
+            <section class="checkout-card">
+              <div class="checkout-card-head">
+                <div>
+                  <span class="checkout-step">Etapa 1</span>
+                  <h2>Identificação</h2>
+                </div>
+                <i class="fa-regular fa-user"></i>
+              </div>
+
+              <div class="checkout-form-grid">
+                <div class="checkout-field full">
+                  <label for="checkoutName">Nome completo</label>
+                  <input id="checkoutName" type="text" placeholder="Digite seu nome completo" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutEmail">E-mail</label>
+                  <input id="checkoutEmail" type="email" placeholder="voce@exemplo.com" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutPhone">WhatsApp</label>
+                  <input id="checkoutPhone" type="tel" placeholder="(31) 9 9999-9999" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutCpf">CPF / CNPJ</label>
+                  <input id="checkoutCpf" type="text" placeholder="Digite seu documento" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutCompany">Empresa</label>
+                  <input id="checkoutCompany" type="text" placeholder="Opcional" />
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-card">
+              <div class="checkout-card-head">
+                <div>
+                  <span class="checkout-step">Etapa 2</span>
+                  <h2>Entrega</h2>
+                </div>
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+
+              <div class="checkout-delivery-options">
+                <label class="checkout-option active">
+                  <input type="radio" name="deliveryType" value="Entrega comercial" checked />
+                  <div>
+                    <strong>Entrega comercial</strong>
+                    <span>Receba o pedido no endereço informado</span>
+                  </div>
+                </label>
+
+                <label class="checkout-option">
+                  <input type="radio" name="deliveryType" value="Retirada combinada" />
+                  <div>
+                    <strong>Retirada combinada</strong>
+                    <span>Retire com alinhamento prévio com a equipe</span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="checkout-form-grid">
+                <div class="checkout-field">
+                  <label for="checkoutZip">CEP</label>
+                  <div class="checkout-zip-wrap">
+                    <input id="checkoutZip" type="text" placeholder="00000-000" />
+                    <button type="button">Calcular</button>
+                  </div>
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutAddress">Endereço</label>
+                  <input id="checkoutAddress" type="text" placeholder="Rua, avenida, número" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutDistrict">Bairro</label>
+                  <input id="checkoutDistrict" type="text" placeholder="Bairro" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutCity">Cidade</label>
+                  <input id="checkoutCity" type="text" placeholder="Cidade" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutState">Estado</label>
+                  <input id="checkoutState" type="text" placeholder="UF" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutReference">Ponto de referência</label>
+                  <input id="checkoutReference" type="text" placeholder="Opcional" />
+                </div>
+              </div>
+
+              <div class="checkout-shipping-box">
+                <div class="checkout-shipping-item">
+                  <i class="fa-solid fa-truck"></i>
+                  <div>
+                    <strong>Entrega visual simulada</strong>
+                    <span>Prazo estimado: 2 a 5 dias úteis</span>
+                  </div>
+                </div>
+
+                <strong class="checkout-shipping-price" data-checkout-shipping-label>R$ 14,90</strong>
+              </div>
+            </section>
+
+            <section class="checkout-card">
+              <div class="checkout-card-head">
+                <div>
+                  <span class="checkout-step">Etapa 3</span>
+                  <h2>Pagamento</h2>
+                </div>
+                <i class="fa-regular fa-credit-card"></i>
+              </div>
+
+              <div class="checkout-payment-grid">
+                <label class="checkout-option active">
+                  <input type="radio" name="paymentType" value="Pix" checked />
+                  <div>
+                    <strong>Pix</strong>
+                    <span>Aprovação rápida e fechamento ágil</span>
+                  </div>
+                </label>
+
+                <label class="checkout-option">
+                  <input type="radio" name="paymentType" value="Cartão de crédito" />
+                  <div>
+                    <strong>Cartão de crédito</strong>
+                    <span>Parcelamento visual para apresentação</span>
+                  </div>
+                </label>
+
+                <label class="checkout-option">
+                  <input type="radio" name="paymentType" value="Boleto / faturamento" />
+                  <div>
+                    <strong>Boleto / faturamento</strong>
+                    <span>Pagamento sob análise comercial</span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="checkout-form-grid">
+                <div class="checkout-field full">
+                  <label for="checkoutCardName">Nome impresso no cartão</label>
+                  <input id="checkoutCardName" type="text" placeholder="Nome como está no cartão" />
+                </div>
+
+                <div class="checkout-field full">
+                  <label for="checkoutCardNumber">Número do cartão</label>
+                  <input id="checkoutCardNumber" type="text" placeholder="0000 0000 0000 0000" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutCardDate">Validade</label>
+                  <input id="checkoutCardDate" type="text" placeholder="MM/AA" />
+                </div>
+
+                <div class="checkout-field">
+                  <label for="checkoutCardCvv">CVV</label>
+                  <input id="checkoutCardCvv" type="text" placeholder="123" />
+                </div>
+
+                <div class="checkout-field full">
+                  <label for="checkoutInstallments">Parcelamento</label>
+                  <select id="checkoutInstallments">
+                    <option>1x sem juros</option>
+                    <option>2x sem juros</option>
+                    <option>3x sem juros</option>
+                    <option>4x sem juros</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-card">
+              <div class="checkout-card-head">
+                <div>
+                  <span class="checkout-step">Etapa 4</span>
+                  <h2>Observações</h2>
+                </div>
+                <i class="fa-regular fa-note-sticky"></i>
+              </div>
+
+              <div class="checkout-field full">
+                <label for="checkoutNotes">Observações do pedido</label>
+                <textarea
+                  id="checkoutNotes"
+                  rows="5"
+                  placeholder="Ex.: horário preferido, pedido para evento, observações de entrega..."
+                ></textarea>
+              </div>
+            </section>
+          </div>
+
+          <aside class="checkout-sidebar">
+            <section class="checkout-summary-card">
+              <div class="checkout-summary-head">
+                <div>
+                  <span class="checkout-step">Resumo</span>
+                  <h2>Seu pedido</h2>
+                </div>
+              </div>
+
+              <div class="checkout-summary-list" data-checkout-items>
+                <div class="checkout-loading-box">
+                  Seu carrinho está sendo carregado...
+                </div>
+              </div>
+
+              <div class="checkout-summary-totals">
+                <div>
+                  <span>Subtotal</span>
+                  <strong data-checkout-subtotal>R$ 0,00</strong>
+                </div>
+
+                <div>
+                  <span>Entrega</span>
+                  <strong data-checkout-shipping>R$ 14,90</strong>
+                </div>
+
+                <div class="is-total">
+                  <span>Total</span>
+                  <strong data-checkout-total>R$ 14,90</strong>
+                </div>
+              </div>
+
+              <div class="checkout-summary-actions">
+                <a
+                  href="#"
+                  class="btn-primary checkout-finish-btn"
+                  data-checkout-finish
+                >
+                  <i class="fa-solid fa-lock"></i>
+                  <span>Finalizar pedido</span>
+                </a>
+
+                <a href="produtos.html" class="btn-secondary">
+                  <i class="fa-solid fa-arrow-left"></i>
+                  <span>Continuar comprando</span>
+                </a>
+              </div>
+
+              <div class="checkout-safe-box">
+                <div class="checkout-safe-item">
+                  <i class="fa-solid fa-shield-heart"></i>
+                  <span>Checkout visual pensado para apresentação comercial</span>
+                </div>
+
+                <div class="checkout-safe-item">
+                  <i class="fa-solid fa-credit-card"></i>
+                  <span>Resumo do pedido conectado ao carrinho visual da loja</span>
+                </div>
+
+                <div class="checkout-safe-item">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>Fechamento rápido com continuidade pelo WhatsApp</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-card" style="margin-top: 18px;">
+              <div class="checkout-card-head">
+                <div>
+                  <span class="checkout-step">Atendimento</span>
+                  <h2>Precisa de ajuda?</h2>
+                </div>
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+
+              <p class="panel-text" style="margin-bottom: 18px;">
+                Fale com a equipe Ciacarne para tirar dúvidas, validar condições e acelerar o fechamento da compra.
+              </p>
+
+              <a
+                href="https://wa.me/5531980392433"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+                style="width: 100%;"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Falar com a equipe</span>
+              </a>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/load-partials.js"></script>
+  <script src="assets/js/store-header.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
